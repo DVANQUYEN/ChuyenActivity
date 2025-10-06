@@ -105,7 +105,6 @@
                 android:id="@+id/textView6"
                 android:layout_width="32dp"
                 android:textColor="@android:color/white"
-
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Back"
@@ -118,12 +117,10 @@
                 android:layout_weight="2"
                 android:gravity="center"
                 android:textColor="@android:color/white"
-
                 android:text="Profile"
                 android:textSize="28dp" />
-
             <ImageButton
-                android:id="@+id/imageButton6"
+                android:id="@+id/imgbtnSetting"
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
                 android:layout_weight="1"
@@ -132,5 +129,58 @@
                 app:srcCompat="@drawable/ic_setting" />
         </LinearLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:layout_width="409dp"
+        android:layout_height="262dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout"
+        app:layout_constraintVertical_bias="0.0">
+
+
+        <EditText
+            android:id="@+id/editTextText3"
+            android:layout_width="316dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Email: Daovanquyen26@gmail.com" />
+
+        <EditText
+            android:id="@+id/editTextText5"
+            android:layout_width="316dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Phone: 0814131817" />
+
+
+        <EditText
+            android:id="@+id/editTextText6"
+            android:layout_width="316dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Skype: daovanquyen" />
+
+
+        <EditText
+            android:id="@+id/editTextText4"
+            android:layout_width="316dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Web: daovanquyen.com" />
+
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
